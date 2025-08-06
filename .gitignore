@@ -1,0 +1,10 @@
+pycache/
+_pycache/_
+.vscode
+*.pyc
+*.pyo
+*.pyd
+.env
+env/
+venv/
+*.pth
